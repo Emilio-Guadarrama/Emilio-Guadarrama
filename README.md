@@ -113,6 +113,8 @@ My portfolio site, in English and Spanish.
   </tr>
 </table>
 
+Also: [VEGA v1.3](https://github.com/LuisFLara04/VEGA-V1.3-FlightComputer), a simplified flight computer that the new Ignitia electronics members designed, with my guidance.
+
 ---
 
 ## Tools
