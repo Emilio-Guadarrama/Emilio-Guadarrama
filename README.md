@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://emilio-guadarrama-portfolio.vercel.app">
+  <a href="https://emilioguadarrama.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
@@ -9,10 +9,10 @@
 </p>
 
 <p align="center">
-  <a href="https://emilio-guadarrama-portfolio.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-242424?style=for-the-badge&logo=vercel&logoColor=f0f0f0"></a>
+  <a href="https://emilioguadarrama.com"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-242424?style=for-the-badge&logo=vercel&logoColor=f0f0f0"></a>
   <a href="https://www.linkedin.com/in/emilioguadarrama/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-242424?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2YwZjBmMCIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B"></a>
   <a href="mailto:emilio.guadarrama@outlook.com"><img alt="Email" src="https://img.shields.io/badge/Email-242424?style=for-the-badge&logo=maildotru&logoColor=f0f0f0"></a>
-  <a href="https://emilio-guadarrama-portfolio.vercel.app/brand_assets/Resume_English.pdf"><img alt="CV" src="https://img.shields.io/badge/Download_CV-242424?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjBmMGYwIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InNxdWFyZSIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciI%2BPHBhdGggZD0iTTEyIDN2MTJNNi41IDEwIDEyIDE1LjUgMTcuNSAxME00IDIwaDE2Ii8%2BPC9zdmc%2B"></a>
+  <a href="https://emilioguadarrama.com/brand_assets/Resume_English.pdf"><img alt="CV" src="https://img.shields.io/badge/Download_CV-242424?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjBmMGYwIiBzdHJva2Utd2lkdGg9IjIuNCIgc3Ryb2tlLWxpbmVjYXA9InNxdWFyZSIgc3Ryb2tlLWxpbmVqb2luPSJtaXRlciI%2BPHBhdGggZD0iTTEyIDN2MTJNNi41IDEwIDEyIDE1LjUgMTcuNSAxME00IDIwaDE2Ii8%2BPC9zdmc%2B"></a>
 </p>
 
 I'm an electronics student at Tec de Monterrey. On Ignitia Rocket Lab I design the flight computers for our rockets: schematics, PCB layout, bring-up on the bench, and going through the flight logs afterwards to see what happened.
@@ -103,7 +103,7 @@ Ground station for IGNIS. It listens with two LoRa receivers at once, logs to mi
 </td>
     <td width="33%" valign="top">
 
-**[Portfolio](https://emilio-guadarrama-portfolio.vercel.app)**
+**[Portfolio](https://emilioguadarrama.com)**
 
 My portfolio site, in English and Spanish.
 
@@ -147,11 +147,11 @@ Also: [VEGA v1.3](https://github.com/LuisFLara04/VEGA-V1.3-FlightComputer), a si
 - FIRST World Championship 2024: qualified by winning the Hermosillo Regional
 
 <p align="center">
-  <a href="https://emilio-guadarrama-portfolio.vercel.app">
+  <a href="https://emilioguadarrama.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-      <img alt="Open the portfolio: emilio-guadarrama-portfolio.vercel.app" src="assets/footer-dark.svg" width="100%">
+      <img alt="Open the portfolio: emilioguadarrama.com" src="assets/footer-dark.svg" width="100%">
     </picture>
   </a>
 </p>
