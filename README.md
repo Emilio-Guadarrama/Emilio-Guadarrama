@@ -24,7 +24,7 @@ I'm an electronics student at Tec de Monterrey. On Ignitia Rocket Lab I design t
     <td valign="top">
 
 - Vice President and Electronics & Avionics Lead at [Ignitia Rocket Lab](https://ignitia.space). The team has 30 members and I lead the 9 in electronics.
-- Flew at LASC 2026 in Brazil: 9th of 45 in the Rocket Challenge (1 km), and 9th of 50 in the Satellite Challenge, where I was CanSat Mission Leader.
+- Flew at LASC 2026 in Brazil: 9th of 45 in the Rocket Challenge (1 km), and 9th of 24 in the PocketQube/CanSat category of the Satellite Challenge, where I was CanSat Mission Leader.
 - Working on the IGNIS flight computer and its MAGNIS ground station.
 - Studying Electronics and Semiconductor Engineering, class of 2029.
 - Before university I spent three seasons in FIRST Robotics with Team Daedalus 7102, starting as a technician and ending as Mechanical Lead.
@@ -141,7 +141,7 @@ Also: [VEGA v1.3](https://github.com/LuisFLara04/VEGA-V1.3-FlightComputer), a si
 
 ## Highlights
 
-- LASC 2026, Brazil: 9th of 45 in the Rocket Challenge (1 km), 9th of 50 in the Satellite Challenge
+- LASC 2026, Brazil: 9th of 45 in the Rocket Challenge (1 km), 9th of 24 in the Satellite Challenge (PocketQube/CanSat category)
 - ENMICE 2025: 2nd place in the project presentation (WIRIKUTA 1.1 test bench)
 - Tec de Monterrey Engineering Expo 2025: 1st place, Physical Prototype
 - FIRST World Championship 2024: qualified by winning the Hermosillo Regional
